@@ -1,9 +1,14 @@
 import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:lab7/data.dart';
+import 'package:lab7/cubits/weather_cubit.dart';
+import 'package:lab7/cubits/wind_cubit.dart';
+import 'package:lab7/data/history_store.dart';
+import 'package:lab7/data/weather_api.dart';
+import 'package:lab7/shared/wind_speed.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
